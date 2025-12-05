@@ -1,0 +1,13 @@
+# Core numerical and data analysis stack
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks for EDA
+jupyter
+
+# Testing
+pytest
